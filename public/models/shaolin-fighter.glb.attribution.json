@@ -1,0 +1,150 @@
+{
+  "uid": "fadf9e85724a4cd5be294aef4354a6ba",
+  "name": "Shang Chi",
+  "author": "Hero Craft",
+  "authorUrl": "https://sketchfab.com/herocrafthub",
+  "license": "CC Attribution",
+  "licenseUrl": null,
+  "modelUrl": "https://sketchfab.com/3d-models/none-fadf9e85724a4cd5be294aef4354a6ba",
+  "thumbnailUrl": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/thumbnails/b28ad5f12e9040bdb77be0f25ff30f1c/e43ed5fa9b60496e9d0e4a6d9f5617f5.jpeg",
+  "glbBytes": 7308992,
+  "faceCount": 10280,
+  "vertexCount": 6035,
+  "textureCount": 3,
+  "textureMaxResolution": 1024,
+  "animationCount": 12,
+  "animations": [
+    {
+      "uid": "0aad0d40f27e4cd78eed0bc8de645357",
+      "name": "ShangChi_Skin01|Body Block",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/0aad0d40f27e4cd78eed0bc8de645357.bin.gz",
+      "size": 388552,
+      "duration": 3.433,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.213512",
+      "updatedAt": "2024-07-19T11:33:38.213542"
+    },
+    {
+      "uid": "0ea9757b65a54e33a221f188858d8794",
+      "name": "ShangChi_Skin01|Defeat",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/0ea9757b65a54e33a221f188858d8794.bin.gz",
+      "size": 716744,
+      "duration": 7.3,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.220810",
+      "updatedAt": "2024-07-19T11:33:38.220838"
+    },
+    {
+      "uid": "7bd9f2f9a7b1499a986ce0b983d16e93",
+      "name": "ShangChi_Skin01|Dying Backwards",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/7bd9f2f9a7b1499a986ce0b983d16e93.bin.gz",
+      "size": 460252,
+      "duration": 4.6,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.225548",
+      "updatedAt": "2024-07-19T11:33:38.225572"
+    },
+    {
+      "uid": "10681448f62d4143a3b631af2dc8aab2",
+      "name": "ShangChi_Skin01|Elbow Uppercut Combo",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/10681448f62d4143a3b631af2dc8aab2.bin.gz",
+      "size": 230200,
+      "duration": 2.433,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.229839",
+      "updatedAt": "2024-07-19T11:33:38.229863"
+    },
+    {
+      "uid": "c6208084a057453d93b27b898f50732e",
+      "name": "ShangChi_Skin01|Falling Down",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/c6208084a057453d93b27b898f50732e.bin.gz",
+      "size": 265708,
+      "duration": 2.267,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.235034",
+      "updatedAt": "2024-07-19T11:33:38.235058"
+    },
+    {
+      "uid": "df0a7a2efb77495884c8e3f90b1cd527",
+      "name": "ShangChi_Skin01|Idle",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/df0a7a2efb77495884c8e3f90b1cd527.bin.gz",
+      "size": 227352,
+      "duration": 2.0,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.240009",
+      "updatedAt": "2024-07-19T11:33:38.240032"
+    },
+    {
+      "uid": "7f9c2fe8dbf843da8e90a7110d2177ed",
+      "name": "ShangChi_Skin01|jumping",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/7f9c2fe8dbf843da8e90a7110d2177ed.bin.gz",
+      "size": 219668,
+      "duration": 1.9,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.245560",
+      "updatedAt": "2024-07-19T11:33:38.245586"
+    },
+    {
+      "uid": "9e1b07e2740b48a087815cc0cf83e547",
+      "name": "ShangChi_Skin01|Receiving An Uppercut",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/9e1b07e2740b48a087815cc0cf83e547.bin.gz",
+      "size": 162244,
+      "duration": 1.667,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.261710",
+      "updatedAt": "2024-07-19T11:33:38.261743"
+    },
+    {
+      "uid": "5dff4df45df14c148bbc0fe905769879",
+      "name": "ShangChi_Skin01|running",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/5dff4df45df14c148bbc0fe905769879.bin.gz",
+      "size": 759052,
+      "duration": 7.867,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.266995",
+      "updatedAt": "2024-07-19T11:33:38.267026"
+    },
+    {
+      "uid": "de2c2b30f1e64e5f867eae6e3a5a76d1",
+      "name": "ShangChi_Skin01|Surprise Uppercut",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/de2c2b30f1e64e5f867eae6e3a5a76d1.bin.gz",
+      "size": 375512,
+      "duration": 3.5,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.272091",
+      "updatedAt": "2024-07-19T11:33:38.272122"
+    },
+    {
+      "uid": "6dc1aed04ece4d9fbe52fad94a7327b4",
+      "name": "ShangChi_Skin01|Victory.fbx",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/6dc1aed04ece4d9fbe52fad94a7327b4.bin.gz",
+      "size": 744912,
+      "duration": 8.533,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.277416",
+      "updatedAt": "2024-07-19T11:33:38.277444"
+    },
+    {
+      "uid": "35c9ca6b603e410eba8bebd4e6dc4aa7",
+      "name": "ShangChi_Skin01|walking",
+      "url": "https://media.sketchfab.com/models/fadf9e85724a4cd5be294aef4354a6ba/fe559b540f9a4888aded45b3b2d8564d/animations/35c9ca6b603e410eba8bebd4e6dc4aa7.bin.gz",
+      "size": 117376,
+      "duration": 1.033,
+      "isLoop": false,
+      "isEnabled": true,
+      "createdAt": "2024-07-19T11:33:38.297700",
+      "updatedAt": "2024-07-19T11:33:38.297719"
+    }
+  ]
+}

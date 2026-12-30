@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#11151a"><title>THE LAST ROUND — Night Shift</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+<canvas id="world" aria-label="The Last Round fighting game"></canvas>
+<div class="grain"></div><div class="vignette"></div>
+<header class="topbar"><div class="brand"><span class="brand-mark">夜</span><span>AFTER HOURS <i>FIGHT CLUB</i></span></div><div class="location"><span class="live-dot"></span> DISTRICT 09 <b>/</b> ROOFTOP DOJO</div><button class="sound" id="soundBtn" aria-label="Toggle sound">♫ <span>SOUND ON</span></button></header>
+<section class="hud" id="hud" hidden>
+<div class="fighter-info"><div class="eyebrow">CHALLENGER <span>01</span></div><div class="fighter-name">THE RUNNER <small>AGE 24</small></div><div class="meter-label"><span>VITALITY</span><span id="hpText">100 / 100</span></div><div class="meter"><i id="health"></i></div><div class="meter-label structure-label"><span>STRUCTURE</span><span id="structureText">0%</span></div><div class="meter structure"><i id="structure"></i></div></div>
+<div class="round-info"><div class="round-label">NIGHT SHIFT <span>—</span> ROUND <b id="roundNum">01</b></div><div class="score"><span id="koCount">00</span><small> / 05</small></div><div class="score-label">TAKEDOWNS</div><div class="combo" id="combo">x<span id="comboNum">0</span> <small>COMBO</small></div></div>
+<div class="objective"><span class="objective-icon">✳</span><div><b id="objectiveTitle">CLEAR THE FLOOR</b><small id="objectiveText">Take out every fighter.</small></div></div>
+</section>
+<div id="toast" class="toast"></div>
+<div class="bottom-ui" id="bottomUi" hidden><div class="tip"><kbd>W A S D</kbd> MOVE <span>·</span> <kbd>J</kbd> STRIKE <span>·</span> <kbd>K</kbd> HEAVY <span>·</span> <kbd>L</kbd> EVADE <span>·</span> <kbd>SPACE</kbd> GUARD</div><button id="pauseBtn" aria-label="Pause">Ⅱ</button></div>
+<div class="mobile-controls" id="mobileControls" hidden><div class="stick-zone" id="stick"><div class="stick-base"><i id="stickKnob"></i></div></div><div class="action-pad"><button data-action="guard" class="act guard">HOLD</button><button data-action="dodge" class="act dodge">EVADE</button><button data-action="heavy" class="act heavy">HEAVY</button><button data-action="strike" class="act strike">STRIKE</button></div></div>
+<div id="overlay" class="overlay"><div class="intro-card"><div class="kicker"><span class="live-dot"></span> UNDERGROUND FIGHT CIRCUIT <span class="thin-line"></span> 01:42 AM</div><div class="title-wrap"><div class="vertical-tag">NO RULES <span>夜</span> NO MERCY</div><h1>THE LAST<br><span>ROUND</span><sup>01</sup></h1><div class="title-slash"></div></div><p class="intro-copy">Five fighters. One way out.<br>Make every move count.</p><button id="startBtn" class="start-btn"><span>ENTER THE DOJO</span><b>↗</b></button><div class="intro-controls"><span><kbd>WASD</kbd> MOVE</span><span><kbd>J</kbd> STRIKE</span><span><kbd>K</kbd> HEAVY</span><span><kbd>L</kbd> EVADE</span><span><kbd>SPACE</kbd> GUARD</span></div><div class="card-foot"><span>SEASON 01 — NIGHT SHIFT</span><span>EST. 1997 <b>◆</b> CITY 09</span></div></div><div class="hero-stamp">PLAY<br><span>HARD</span></div></div>
+<div id="endScreen" class="end-screen" hidden><div class="end-card"><div class="kicker">NIGHT SHIFT — DISTRICT 09</div><h2 id="endTitle">FLOOR<br><span>CLEARED.</span></h2><p id="endCopy">You made it through the night.</p><div class="end-stats"><div><b id="finalKos">05</b><small>TAKEDOWNS</small></div><div><b id="finalTime">00:00</b><small>TIME ELAPSED</small></div><div><b id="finalRank">S</b><small>FIGHTER RANK</small></div></div><button id="againBtn" class="start-btn"><span>RUN IT BACK</span><b>↗</b></button></div></div>
+</main><script src="game.js"></script></body></html>
